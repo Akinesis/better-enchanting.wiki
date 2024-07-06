@@ -157,5 +157,6 @@ Essence Of Channeling (For ... well, you know what for)
 
 First of all, thank you for reading and taking an interest in my mod.
 It is still pretty early in its development stage and will probably need a lot of changes, particularly regarding recipe balancing.
+
 I'm planning on adding full support for a few selected mods that add new enchantments to Minecraft, but do note that it's should be compatible with most mods; you just need to edit the config file by adding each new enchant and their ingredients to the config of my mod, so enjoy ;).
-I will probably keep adding a few other mechanics and redrawing some of the icons that I don't like, but yeah, ... That's it 😃 
+I will probably keep adding a few other mechanics and redrawing some of the icons that I don't like (I'm looking at you Essence Of The Sea), but yeah, ... That's it 😃 
