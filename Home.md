@@ -80,7 +80,7 @@ For exemple, a Golden Helmet with 25 enchentability will result in a 25% discoun
 The value is then finally rounded (8.4 becomes 8 but 11.7 becomes 12).
 
 <details> 
-<summary>Exemples of calculation :</summary>
+<summary><strong>Exemples of calculation :</strong></summary>
 
 	Let's put Unbreaking I on the Mending, Protection I Iron Chestplate
 	Unbreaking have a weight of 5
@@ -89,8 +89,8 @@ The value is then finally rounded (8.4 becomes 8 but 11.7 becomes 12).
 	⚖️ = 2.6 *1.2  => 3.12
 	Finaly, we add 2, the total number of enchantments level on this tiem
 	⚖️ = 3.12 + 2  => 5.12
-        Iron Chestplate have an enchantability of 9, so a 9% reduction
-        ⚖️ = 5.12 - 9% => 4.65
+	Iron Chestplate have an enchantability of 9, so a 9% reduction
+	⚖️ = 5.12 - 9% => 4.65
 	As Unbreaking is not a treasure enchant, the final cost is 5
 
 	Now, let's put Mendig on our Sharpenss V Diamond Sword
@@ -101,9 +101,10 @@ The value is then finally rounded (8.4 becomes 8 but 11.7 becomes 12).
 	Finaly, we add 5, the total number of enchantments level on this tiem
 	⚖️ = 5.5 + 5  => 10.5
 	As Mending is a treasure enchant, we double the cost (10.5*2) -> 21
-        Diamond Sword have an enchantability of 10, so a 10% reduction
-        ⚖️ = 21 - 10% => 18,9
-        The final cost is 19
+	Diamond Sword have an enchantability of 10, so a 10% reduction
+	⚖️ = 21 - 10% => 18,9
+	The final cost is 19
+
 </details>
 
 (The "8" in the formula is a bit of a "magic number" and may be changed.)
