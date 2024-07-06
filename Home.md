@@ -72,29 +72,38 @@ So a Mending, Protection I chestplate will increase later enchantment by **20%**
 This new value is then again raised by the sum of all enchantment levels of the item.
 A Mending, Protection I chestplate will increase the cost by **2** but Sharpness V Sworld would increase it by **5**.
 
-Finally, if the enchantment is a [Treasure enchantment](https://minecraft.fandom.com/wiki/Enchanting#Summary_of_enchantments), its cost is doubled.
+Then, if the enchantment is a [Treasure enchantment](https://minecraft.fandom.com/wiki/Enchanting#Summary_of_enchantments), its cost is doubled.
+
+As a final modification, the mod applie a discount in form of percentage to the cost equal to the enchantability of the item.
+For exemple, a Golden Helmet with 25 enchentability will result in a 25% discount on the price.
+
 The value is then finally rounded (8.4 becomes 8 but 11.7 becomes 12).
 
 <details> 
 <summary>Exemples of calculation :</summary>
 
-	Let's put Unbreaking I on the Mending, Protection I chestplate
+	Let's put Unbreaking I on the Mending, Protection I Iron Chestplate
 	Unbreaking have a weight of 5
 	⚖️ = (8/5) + 1   => 2.6
 	We then add 20% of the price
 	⚖️ = 2.6 *1.2  => 3.12
 	Finaly, we add 2, the total number of enchantments level on this tiem
 	⚖️ = 3.12 + 2  => 5.12
+        Iron Chestplate have an enchantability of 9, so a 9% reduction
+        ⚖️ = 5.12 - 9% => 4.65
 	As Unbreaking is not a treasure enchant, the final cost is 5
 
-	Now, let's put Mendig on our Sharpenss V sword
+	Now, let's put Mendig on our Sharpenss V Diamond Sword
 	Mending as a weight of 2
 	⚖️ = (8/2) + 1   => 5
 	We then add 10% of the price
 	⚖️ = 5 *1.1  => 5.5
 	Finaly, we add 5, the total number of enchantments level on this tiem
 	⚖️ = 5.5 + 5  => 10.5
-	As Mending is a treasure enchant, the final cost is (10.5*2) -> 21
+	As Mending is a treasure enchant, we double the cost (10.5*2) -> 21
+        Diamond Sword have an enchantability of 10, so a 10% reduction
+        ⚖️ = 21 - 10% => 18,9
+        The final cost is 19
 </details>
 
 (The "8" in the formula is a bit of a "magic number" and may be changed.)
