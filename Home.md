@@ -9,13 +9,14 @@ As in vanilla, the more bookshelves you put around the table, the better enchant
 
 The first thing you will notice upon opening the enchanting table is that it does not look like vanilla, so let's explain it a bit : 
 
-![TheNewScreen](https://github.com/Akinesis/better-enchanting/assets/6651712/e45d96d9-8fbf-4515-8c28-56a7c574c33a)
+![346266634-e45d96d9-8fbf-4515-8c28-56a7c574c33a](https://github.com/Akinesis/better-enchanting/assets/6651712/db733ce2-2951-48ec-a470-aa665539ac59)
+
 
 Now that you know what you are looking at, let's put an item in the item slot. I didn't modify the list of what items can be enchanted.
 As you can see, the UI resembles more of a skill tree now. Each different enchantment is a branch, and each entry on that branch is an enchantment level.
 You will notice, while hovering over the enchantment, that it asks, in addition to levels and lapis lazuli, an ingredient for the enchantment to happen. The item is also visible on top of the enchanting book, when you hover over any specific enchantment.
 
-![enchantingMyItem](https://github.com/Akinesis/better-enchanting/assets/6651712/36475558-6d19-48e6-ba76-db1b044c31d3)
+![The new screen](https://github.com/Akinesis/better-enchanting/assets/6651712/36475558-6d19-48e6-ba76-db1b044c31d3)
 
 So, in this example, to put Fire Aspect I on my Iron sword, i need 2 Lapis Lazuli, 5 Levels and 1 Fire Charge. As i didn't put any fire cahrges in the third slot, if i click on it, nothing will happen.
 The green number under each enchantment is how much level this will cost you (same info as in the tooltip).
