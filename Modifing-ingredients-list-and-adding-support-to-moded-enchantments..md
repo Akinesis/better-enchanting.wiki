@@ -41,6 +41,45 @@ Exemple for an hypotetical enchant named `My Custom Enchant` of the mod `My Cust
 }
 ```
 
+## Modifying indvidual costs of enchantment level :
+
+You can change specicific ingredients and cost for each enchantment level separatly via the use of datapack.
+By adding entry with the correct synthax in the repertory ```data/betterenchanting/enchanting``` you can choose which ingredient and in which quantity is requiered for each separate level of the enchant. Each new enchantement data need to be in their own file.
+You can specify either or the the new ingredient or the quantity of said ingredient.
+### Note : If you just whant to change the ingredeitns and not it's cost, i strongly zdvise to use the configuration system showned above.
+
+**_Changing Mending ingredient and cost_**
+```
+{
+  "enchantment": "minecraft:mending",
+  "ingredients": [
+    {
+      "level": 1,
+      "ingredient": "minecraft:cobblestone",
+      "count": 64
+    }
+  ]
+}
+```
+
+**_Changing Cost of Unbreaking 2 and changing cost and ingredients of Unbreaking 3_**
+```
+{
+  "enchantment": "minecraft:unbreaking",
+  "ingredients": [
+    {
+      "level": 2,
+      "count": 64
+    },
+    {
+      "level": 3,
+      "ingredient": "minecraft:stone",
+      "count": 27
+    }
+  ]
+}
+```
+
 ### This mod has full compatibility (with custom items and recipes) for the following mods :
 - [https://modrinth.com/datapack/neoenchant](https://modrinth.com/datapack/neoenchant)
 - [https://modrinth.com/mod/the-bumblezone-fabric](https://modrinth.com/mod/the-bumblezone-fabric)
