@@ -128,6 +128,7 @@ The value is also caped to the max count of an item stack, to prevent things lik
 * Librarians no longer sell enchanted books, but may sell enchantment ingredients of various rarities in place.
 * You can't find enchanted books anywhere, their spawns have been replaced with their respective enchantment essence, or random ones. Due to the anvil rework, you can no longer apply enchantment books to an item.
 * Most tools can be enchanted with their "secondary enchantments" (e.g., Efficiency on sheer or Thorns on all armors), and axes can be enchanted with most of the Swords enchantments.
+* Added an "Enchantment Catalyst" that can store enchantemnts removed at the Grindstone and be use at the anvil, same as enchanted books.
 
 ### Essences and how to craft them 💎
 
@@ -163,6 +164,19 @@ Essence Of Protection (for Protection V)
 
 ![image](https://github.com/Akinesis/better-enchanting/assets/6651712/ab996751-7fd3-41a3-8950-a16f0dcb668a)
 Essence Of Channeling (For ... well, you know what for)
+
+### Enchantment Catalyst ? 🔮 
+
+The catalyst is a new item that can stor enchantement and be combine with each other at the anvil.
+You can then combine any Enchantment Catalyst with an item at an anvil to enchant the item jsut like with a book in vanilla Minecraft.
+
+To charge a catalyst, you need to put any enchanted item at a grindstone on the top slot and a blan Enchantment Catalyst on the bottom slot.
+The result is an Enchantment Catalyst charged with every enchants of the item.
+
+⚠️ Warning !!! The procedure destroy the item.  
+There is a 10% chance (value can be changed in config) that an empty Catalyst will be returned when on use on an Anvil.
+
+![6e7fb89d270823aa9520fd1499384d183d6ace64](https://github.com/user-attachments/assets/cd81e850-2ea8-475c-95dc-48b90a2874de)
 
 # 🏳️‍🌈 Final worlds 🏳️‍🌈
 
